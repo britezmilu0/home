@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+ 
+    .btn {
+        @apply px-4 py-2 rounded-lg font-medium inline-flex justify-center tracking-tight;
+
+    }
+    .btn-primary {
+        @apply bg-black text-white;
+    }
+    .btn-text {
+        @apply text-black bg-transparent;
+    }
+    .logo-ticket-image {
+        @apply h-8 w-auto;
+    }
+    .tag {
+        @apply text-sm inline-flex border border-[#222]/10 px-3 py-1 rounded-lg tracking-tight ;
+        }
+        #example ::-webkit-scrollbar {
+    height: 5px;
+    background: #fff3;
+    border-radius: 1ex;
+    }
+    #example ::-webkit-scrollbar-thumb {
+    background: var(--accent);
+    border-radius: 1ex;
+    }
+    #example ::-webkit-scrollbar-corner {
+    background: #fff3;
+    }
+}
